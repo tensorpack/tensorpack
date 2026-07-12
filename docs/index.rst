@@ -14,11 +14,11 @@ Tensorpack is Yet Another TF high-level API, but different in:
 - Focus on **training speed**.
 
   - Speed comes for free with tensorpack -- it uses TensorFlow in the
-    **efficient way** with no extra overhead. On common CNNs, it runs 
+    **efficient way** with no extra overhead. On common CNNs, it runs
     `1.2~5x faster <https://github.com/tensorpack/benchmarks/tree/master/other-wrappers>`_
     than the equivalent Keras code.
 
-  - Data-parallel multi-GPU/distributed training strategy is off-the-shelf to use. 
+  - Data-parallel multi-GPU/distributed training strategy is off-the-shelf to use.
     It scales as well as Google's
     `official benchmark <https://www.tensorflow.org/performance/benchmarks>`_.
     You cannot beat its speed unless you're a TensorFlow expert.

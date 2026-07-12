@@ -7,7 +7,7 @@ In tensorpack, you can use __any__ symbolic functions you have written or seen e
 
 If you would like, you can make a symbolic function become a "layer" by following some simple rules, and then gain benefits from tensorpack.
 
-Take a look at the [ShuffleNet example](../../examples/ImageNetModels/shufflenet.py#L22) 
+Take a look at the [ShuffleNet example](../../examples/ImageNetModels/shufflenet.py#L22)
 to see an example of how to define a custom layer:
 
 ```python
